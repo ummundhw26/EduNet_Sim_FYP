@@ -1,0 +1,10 @@
+# Use the same dependency versions for training and inference.
+streamlit>=1.50,<2
+plotly>=6,<8
+pandas>=2.2,<3
+numpy>=2,<3
+scikit-learn>=1.6,<2
+joblib>=1.4,<2
+scapy>=2.6,<3
+graphviz>=0.20,<1
+pytest>=8,<10

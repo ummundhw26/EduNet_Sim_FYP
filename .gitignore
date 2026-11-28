@@ -1,0 +1,39 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Local environment and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# Dataset files
+data/
+*.csv
+*.pcap
+*.pcapng
+
+# Trained ML models
+models/
+models_live/
+*.joblib
+*.pkl
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
