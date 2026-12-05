@@ -72,10 +72,11 @@ class Capture:
             ):
                 sniff(
                     iface=self.interface,
+                    filter="not tcp port 8501",
                     prn=self._packet,
                     store=False,
                     timeout=1,
-                )
+            )
 
         except Exception as exc:
             self.error = f"{type(exc).__name__}: {exc}"
